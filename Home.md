@@ -7,6 +7,6 @@ Welcome to the Minor-GarageManagementSysteem wiki!
 
 Eerste stappen
 * IS => Pim
-* ServiceBus en agent => Esra
+* ServiceBus, PcS en agent => Esra
 * BS => Caspar
 * FrontEnd => Pim
