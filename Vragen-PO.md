@@ -1,1 +1,1 @@
-Wat moet er gebeuren als er geen verbinden met het RDW gemaakt kan worden?
+* Wat moet er gebeuren als er geen verbinden met het RDW gemaakt kan worden?
